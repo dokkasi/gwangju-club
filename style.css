@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: #fff;
+}
+
+header {
+  background: linear-gradient(90deg, #4e54c8, #8f94fb);
+  padding: 30px 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.feed {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 30px;
+  max-width: 1400px;
+  margin: 0 auto;
+  grid-auto-flow: dense;
+}
+
+.post {
+  background: #1e1e1e;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.post:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.8);
+}
+
+.post img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.post p {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.post.quote {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 24px;
+  font-size: 1.3rem;
+  font-style: italic;
+  line-height: 1.6;
+  color: #fff;
+  background: linear-gradient(135deg, #ff9966, #ff5e62);
+  grid-row: span 2; /* 존재감 있게 2줄 차지 */
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #222;
+  color: #aaa;
+  margin-top: 40px;
+}
+.post.quote {
+  grid-column: span 2;   /* 가로 2칸 */
+  grid-row: span 2;      /* 세로 2줄 */
+  font-size: 1.6rem;
+  font-style: italic;
+  line-height: 1.8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(135deg, #ff9966, #ff5e62);
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.7);
+  padding: 30px;
+}
